@@ -1,0 +1,59 @@
+# Best-Odds-Calculator Configuration
+# Adapted for OLIMP & 1XBET (KZ region)
+
+# Path to Chrome WebDriver
+# Если chromedriver.exe лежит в корне проекта — оставь "chromedriver"
+webdriver_path: "chromedriver"
+
+# Currently selected league
+selected_league: "ligue_1"
+
+# Betting parameters
+betting:
+  total_amount: 600
+
+# League configurations
+leagues:
+  ligue_1:
+    urls:
+      # OLIMP (Казахстан)
+      - "https://new.olimpbet.kz/line/football"
+      # 1XBET (зеркало, может меняться)
+      - "https://1xbet.kz/line/football"
+    container_classes:
+      - "event-table"
+      - "c-events"
+    match_classes:
+      - "event-name"
+      - "c-events__name"
+    odds_classes:
+      - "coef"
+      - "c-bets__bet"
+
+  premier_league:
+    urls:
+      - "https://new.olimpbet.kz/line/football"
+      - "https://1xbet.kz/line/football"
+    container_classes:
+      - "event-table"
+      - "c-events"
+    match_classes:
+      - "event-name"
+      - "c-events__name"
+    odds_classes:
+      - "coef"
+      - "c-bets__bet"
+
+  la_liga:
+    urls:
+      - "https://new.olimpbet.kz/line/football"
+      - "https://1xbet.kz/line/football"
+    container_classes:
+      - "event-table"
+      - "c-events"
+    match_classes:
+      - "event-name"
+      - "c-events__name"
+    odds_classes:
+      - "coef"
+      - "c-bets__bet"
